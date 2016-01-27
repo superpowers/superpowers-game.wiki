@@ -1,6 +1,9 @@
 # Superpowers Game
 
-This is the documentation wiki for Superpowers Game, a [Superpowers](https://github.com/superpowers/superpowers) system to make 2D and 3D games with TypeScript, powered by [Three.js](http://threejs.org/) under the hood.
+This is the documentation wiki for Superpowers Game, a [Superpowers](https://github.com/superpowers/superpowers) system for 2D and 3D game development with TypeScript, powered by [Three.js](http://threejs.org/) under the hood.
+
+This wiki's purpose is to explain how Superpowers Game is designed and how it works.  
+You can find tutorials at http://docs.superpowers-html5.com/
 
 ## Scripting API and underlying engine
 
